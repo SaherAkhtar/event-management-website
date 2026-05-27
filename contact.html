@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Pro Event Manager - Contact</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css" />
+<link rel="stylesheet" href="./script.js">
+<link rel="stylesheet" href="./server.js">
+</head>
+<body>
+
+<header>
+  <nav class="navbar container">
+    <a href="index.html" class="logo">ProEvent</a>
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="booking.html" class="nav-link">Book Event</a></li>
+      <li><a href="contact.html" class="nav-link active">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="section container">
+    <h2>Contact Us</h2>
+    <p>Have questions? Reach out and we’ll be happy to help!</p>
+    <form id="contactForm" class="booking-form">
+      <label for="name">Name *</label>
+      <input type="text" id="name" name="name" placeholder="Your full name" required />
+
+      <label for="email">Email *</label>
+      <input type="email" id="email" name="email" placeholder="your.email@example.com" required />
+
+      <label for="message">Message *</label>
+      <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+      <button type="submit" class="btn btn-primary">Send Message</button>
+      <div id="contactMessage" class="form-message"></div>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-content">
+    <p>© 2026 Pro Event Manager. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

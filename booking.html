@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Pro Event Manager - Book Event</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+
+<header>
+  <nav class="navbar container">
+    <a href="index.html" class="logo">ProEvent</a>
+    <ul class="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="booking.html" class="active">Book Event</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="section container">
+    <h2>Book Your Event</h2>
+
+```
+<form id="bookingForm" class="booking-form">
+
+  <label>Name *</label>
+  <input type="text" name="name" required />
+
+  <label>Email *</label>
+  <input type="email" name="email" required />
+
+  <label>Event Date *</label>
+  <input type="date" name="date" required />
+
+  <label>Event Type *</label>
+  <select name="eventType" required>
+    <option value="">Select</option>
+    <option>Wedding</option>
+    <option>Corporate</option>
+    <option>Birthday</option>
+    <option>Custom</option>
+  </select>
+
+  <label>Decoration *</label>
+  <select name="decor" required>
+    <option value="">Select</option>
+    <option>Classic</option>
+    <option>Luxury</option>
+    <option>Modern</option>
+  </select>
+
+  <label>Food Package *</label>
+  <select name="food" required>
+    <option value="">Select</option>
+    <option>Standard</option>
+    <option>Premium</option>
+    <option>Royal</option>
+  </select>
+
+  <label>Estimated Budget *</label>
+  <input type="number" name="budget" required />
+
+  <label>Additional Details</label>
+  <textarea name="details"></textarea>
+
+  <div class="form-message"></div>
+
+  <button type="submit" class="btn btn-primary">Submit Booking</button>
+
+</form>
+```
+
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Pro Event Manager. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
